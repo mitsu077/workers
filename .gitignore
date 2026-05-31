@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.supportxmr_monitor/
+state_*.json
